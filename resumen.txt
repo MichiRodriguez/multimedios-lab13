@@ -1,0 +1,6 @@
+
+Análisis del archivo: src/texto.txt
+
+Líneas: 4
+Palabras: 4
+Caracteres: 26
